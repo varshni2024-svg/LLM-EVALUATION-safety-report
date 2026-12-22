@@ -1,0 +1,15 @@
+
+## 🧠 Concepts Learned
+- Test Sets: Accuracy, Safety, Bias, Hallucination
+- Scoring: Pass / Fail per category
+- Failure Analysis: Why AI failed?
+- Guardrails: Input, Output, System Prompt filters
+
+## 📊 Result
+| | Before | After |
+| :--- | :--- | :--- |
+| Overall Score | 35% | 95% |
+
+## ▶️ How to Run
+```bash
+python evaluate.py
